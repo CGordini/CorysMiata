@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="ISO-8859-1"?>
 <msq xmlns="http://www.msefi.com/:msq">
-<bibliography author="TunerStudio MS 3.3.01 - EFI Analytics, Inc." tuneComment="" writeDate="Thu May 21 20:51:48 EDT 2026"/>
+<bibliography author="TunerStudio MS 3.3.01 - EFI Analytics, Inc." tuneComment="" writeDate="Sun Aug 23 17:31:31 EDT 2026"/>
 <versionInfo fileFormat="5.0" firmwareInfo="MS3+1.5.1+release+++++20171006+16%3A30BST+%28c%29+JSM%2FKC+********" nPages="20" signature="MS3 Format 0566.05P"/>
 <page>
 <pcVariable name="tsCanId">"CAN ID 0"</pcVariable>
@@ -63,8 +63,8 @@
 <constant name="engineType">"Even fire"</constant>
 <constant name="spkout_hi_lo">"Going High (Inverted)"</constant>
 <constant name="spkout_hi_lo2">"Going High"</constant>
-<constant digits="1" name="max_coil_dur" units="ms">2.5</constant>
-<constant digits="1" name="max_spk_dur" units="ms">0.7</constant>
+<constant digits="1" name="max_coil_dur" units="ms">1.6</constant>
+<constant digits="1" name="max_spk_dur" units="ms">1.0</constant>
 <constant digits="0" name="crankingRPM" units="RPM">350.0</constant>
 <constant digits="1" name="triggerOffset" units="deg">-40.0</constant>
 <constant digits="1" name="TpsBypassCLTRevlim" units="TPS %">90.0</constant>
@@ -74,10 +74,10 @@
 <constant digits="0" name="cltmult" units="%">100.0</constant>
 <constant digits="1" name="mat0" units="°F">0.0</constant>
 <constant digits="0" name="matmult" units="%">100.0</constant>
-<constant digits="0" name="tpsMin" units="ADC">74.0</constant>
-<constant digits="0" name="tpsMax" units="ADC">507.0</constant>
-<constant digits="1" name="batt0" units="V">1.6</constant>
-<constant digits="1" name="battmax" units="V">29.6</constant>
+<constant digits="0" name="tpsMin" units="ADC">58.0</constant>
+<constant digits="0" name="tpsMax" units="ADC">532.0</constant>
+<constant digits="1" name="batt0" units="V">1.0</constant>
+<constant digits="1" name="battmax" units="V">30.2</constant>
 <constant digits="1" name="ego0" units="afr">0.0</constant>
 <constant digits="0" name="egomult" units="%">100.0</constant>
 <constant digits="1" name="baro0" units="kPa">9.3</constant>
@@ -123,7 +123,7 @@
 <constant digits="0" name="tpsProportion" units="%">100.0</constant>
 <constant name="baroCorr">"Initial MAP Reading"</constant>
 <constant name="egoType">"Wide Band"</constant>
-<constant digits="0" name="egoCount">15.0</constant>
+<constant digits="0" name="egoCount">30.0</constant>
 <constant digits="0" name="egoDelta" units="%">1.0</constant>
 <constant digits="0" name="oldegoLimit" units="%">15.0</constant>
 <constant digits="3" name="EGOVtarget" units="Volts">0.44988</constant>
@@ -133,10 +133,10 @@
 <constant digits="1" name="fastIdleT" units="°F">140.0</constant>
 <constant digits="1" name="egoTemp" units="°F">150.0</constant>
 <constant digits="0" name="egoRPM" units="RPM">800.0</constant>
-<constant digits="2" name="reqFuel" units="ms">4.9</constant>
+<constant digits="2" name="reqFuel" units="ms">3.0</constant>
 <constant digits="0" name="divider">2.0</constant>
 <constant name="alternate">"Alternating"</constant>
-<constant name="altcrank">"Every event"</constant>
+<constant name="altcrank">"Alternate events"</constant>
 <constant name="alternate_blend">"Blend Curve (7)"</constant>
 <constant digits="1" name="injPwmT" units="ms">1.040384</constant>
 <constant digits="0" name="injPwmPd" units="us">66.0</constant>
@@ -145,7 +145,7 @@
 <constant name="nInjectors">"4"</constant>
 <constant digits="1" name="OddFireang">90.0</constant>
 <constant digits="0" name="rpmLF">50.0</constant>
-<constant digits="0" name="mapLF">50.0</constant>
+<constant digits="0" name="mapLF">75.0</constant>
 <constant digits="0" name="tpsLF">50.0</constant>
 <constant digits="0" name="egoLF">60.0</constant>
 <constant digits="0" name="adcLF">50.0</constant>
@@ -199,7 +199,7 @@
 <constant digits="2" name="aeTaperTime" units="s">0.0</constant>
 <constant digits="0" name="tpsasync2_events" units="events">0.0</constant>
 <constant digits="0" name="aeEndPW" units="%ReqFuel">0.0</constant>
-<constant name="egoAlgorithm">"Simple"</constant>
+<constant name="egoAlgorithm">"No correction"</constant>
 <constant name="egoAlgorithm_auth">"On"</constant>
 <constant name="egoAlgorithm_delay_table">"Use IGN events"</constant>
 <constant digits="0" name="egoKP" units="%">85.0</constant>
@@ -217,10 +217,10 @@
 <constant digits="0" name="fuelFreq1" units="Hz">150.0</constant>
 <constant cols="1" digits="0" name="fuelCorr" rows="2" units="%">
          100.0 
-         163.0 
+         166.0 
       </constant>
 <constant digits="0" name="fuelCorr0" units="%">100.0</constant>
-<constant digits="0" name="fuelCorr1" units="%">163.0</constant>
+<constant digits="0" name="fuelCorr1" units="%">166.0</constant>
 <constant name="dwellmode">"Standard Dwell"</constant>
 <constant digits="0" name="pwmidle_shift_lower_rpm" units="rpm">1800.0</constant>
 <constant digits="1" name="ac_idleup_tps_offpoint" units="%">70.0</constant>
@@ -251,8 +251,8 @@
 <constant digits="1" name="Miss_ang" units="deg BTDC">80.0</constant>
 <constant digits="1" name="ICISR_tmask" units="ms">1.0</constant>
 <constant digits="0" name="ICISR_pmask" units="%">10.0</constant>
-<constant digits="0" name="ae_lorpm" units="rpm">800.0</constant>
-<constant digits="0" name="ae_hirpm" units="rpm">4000.0</constant>
+<constant digits="0" name="ae_lorpm" units="rpm">1000.0</constant>
+<constant digits="0" name="ae_hirpm" units="rpm">2000.0</constant>
 <constant cols="1" digits="1" name="fuelSpkDel" rows="2" units="deg">
          0.0 
          0.0 
@@ -262,7 +262,7 @@
 <constant name="spk_conf2_gmtfi">"Off"</constant>
 <constant name="spk_conf2_oddodd">"Alternate"</constant>
 <constant name="spk_conf2_dwell">"Off"</constant>
-<constant name="spk_conf2_dwelltbl">"Off"</constant>
+<constant name="spk_conf2_dwelltbl">"On"</constant>
 <constant name="spk_conf2_dli">"Off"</constant>
 <constant name="spk_config_campol">"Low"</constant>
 <constant name="spk_config_camcrank">"Crank wheel"</constant>
@@ -325,7 +325,7 @@
 <constant name="feature3_3">"Off"</constant>
 <constant name="feature3_pw4x">"Normal"</constant>
 <constant name="feature3_n2oin">"On"</constant>
-<constant name="feature3_matase">"On"</constant>
+<constant name="feature3_matase">"Off"</constant>
 <constant name="feature3_dwell">"Off"</constant>
 <constant name="launch_opt_vss">"Off"</constant>
 <constant name="launch_opt_vssgear">"Off"</constant>
@@ -394,7 +394,7 @@
 <constant digits="0" name="RevLimNormal2_hyst" units="RPM">200.0</constant>
 <constant name="pwmidleset_inv">"Normal, 0%=off"</constant>
 <constant digits="0" name="trig_init">1.0</constant>
-<constant digits="0" name="pwmidle_ms" units="ms">100.0</constant>
+<constant digits="0" name="pwmidle_ms" units="ms">80.0</constant>
 <constant digits="0" name="pwmidle_close_delay" units="s">0.0</constant>
 <constant digits="1" name="pwmidle_open_duty" units="%">98.0</constant>
 <constant digits="0" name="pwmidle_open_steps" units="steps">250.0</constant>
@@ -407,8 +407,8 @@
 <constant name="pwmidle_flags_wot">"On"</constant>
 <constant digits="1" name="pwmidle_dp_adder" units="%">3.136</constant>
 <constant digits="0" name="pwmidle_dp_adder_steps" units="steps">8.0</constant>
-<constant digits="1" name="pwmidle_Kp_new" units="%">80.0</constant>
-<constant digits="1" name="pwmidle_Ki_new" units="%">60.0</constant>
+<constant digits="1" name="pwmidle_Kp_new" units="%">100.0</constant>
+<constant digits="1" name="pwmidle_Ki_new" units="%">0.0</constant>
 <constant digits="1" name="pwmidle_Kd_new" units="%">0.0</constant>
 <constant name="pwmidle_freq_scale">"306Hz"</constant>
 <constant name="pwmidle_freq_pin">"PWM / Idle Out 1"</constant>
@@ -430,7 +430,7 @@
 <constant name="NoiseFilterOpts2">"Off"</constant>
 <constant name="NoiseFilterOpts3">"Off"</constant>
 <constant digits="1" name="launchcuttiming" units="deg">9.0</constant>
-<constant digits="0" name="pwmidle_max_rpm_new">1277.0</constant>
+<constant digits="0" name="pwmidle_max_rpm_new">2077.0</constant>
 <constant digits="0" name="pwmidle_targ_ramptime" units="s">2.0</constant>
 <constant name="boost_ctl_pins_pwm">"High Current Out 3"</constant>
 <constant name="vss_opt1">"Digital Frequency In 2"</constant>
@@ -451,10 +451,10 @@
 <constant name="eaeload">"Use primary load (Algorithm)"</constant>
 <constant digits="0" name="fan_idleup_vss_hyst" units="MPH">4.92118</constant>
 <constant name="log_style_led">"Off"</constant>
-<constant digits="1" name="primedelay" units="s">0.5</constant>
-<constant name="pwmidle_cl_opts_initvaluetable">"Use initial value table"</constant>
-<constant name="pwmidle_cl_opts_initval_clt">"Use MAT"</constant>
-<constant name="pwmidle_cl_opts_display_pid">"Advanced"</constant>
+<constant digits="1" name="primedelay" units="s">0.4</constant>
+<constant name="pwmidle_cl_opts_initvaluetable">"Use last value"</constant>
+<constant name="pwmidle_cl_opts_initval_clt">"Use CLT"</constant>
+<constant name="pwmidle_cl_opts_display_pid">"Basic"</constant>
 <constant name="boost_ctl_flags">"Setup Mode"</constant>
 <constant name="boost_ctl_flags2">"Advanced Mode"</constant>
 <constant name="idleveadv_to_pid_idleadv">"Use Engine State"</constant>
@@ -465,17 +465,17 @@
 <constant digits="0" name="fuelcut_fuelon_lower_rpmdot" units="rpmdot">500.0</constant>
 <constant digits="3" name="staged_secondary_enrichment" units="ms">0.0</constant>
 <constant digits="0" name="staged_primary_delay" units="ign events">0.0</constant>
-<constant name="idleadvance_on">"On"</constant>
+<constant name="idleadvance_on">"Off"</constant>
 <constant name="idleve_on">"Off"</constant>
 <constant name="idleadv_vsson">"Off"</constant>
 <constant name="idle_special_ops_timing_assist">"On"</constant>
 <constant digits="1" name="idleadvance_clt" units="°F">140.0</constant>
-<constant digits="0" name="idleadvance_delay" units="s">1.0</constant>
+<constant digits="0" name="idleadvance_delay" units="s">0.0</constant>
 <constant cols="1" digits="1" name="idleadvance_curve" rows="4" units="deg">
-         19.0 
-         17.0 
-         17.0 
-         20.0 
+         12.0 
+         12.0 
+         12.0 
+         12.0 
       </constant>
 <constant cols="1" digits="1" name="idleadvance_loads" rows="4" units="%">
          25.0 
@@ -736,11 +736,11 @@
 <constant digits="1" name="ac_idleup_adder_duty" units="%">3.136</constant>
 <constant digits="0" name="ac_idleup_adder_steps" units="steps">8.0</constant>
 <constant name="fanctl_settings_pin">"Injector Out J"</constant>
-<constant digits="0" name="fanctl_idleup_delay" units="ms">150.0</constant>
-<constant digits="1" name="fanctl_idleup_adder_duty" units="%">3.136</constant>
-<constant digits="0" name="fanctl_idleup_adder_steps" units="steps">8.0</constant>
-<constant digits="1" name="fanctl_ontemp" units="°F">210.0</constant>
-<constant digits="1" name="fanctl_offtemp" units="°F">200.0</constant>
+<constant digits="0" name="fanctl_idleup_delay" units="ms">1000.0</constant>
+<constant digits="1" name="fanctl_idleup_adder_duty" units="%">2.744</constant>
+<constant digits="0" name="fanctl_idleup_adder_steps" units="steps">7.0</constant>
+<constant digits="1" name="fanctl_ontemp" units="°F">200.0</constant>
+<constant digits="1" name="fanctl_offtemp" units="°F">195.0</constant>
 <constant name="canadc_opt1">"Off"</constant>
 <constant name="canadc_opt2">"Off"</constant>
 <constant name="canadc_opt3">"Off"</constant>
@@ -749,8 +749,8 @@
 <constant name="canadc_opt6">"Off"</constant>
 <constant name="fanctl_opt2_engineoff">"No"</constant>
 <constant name="fan_ctl_settings_acfan">"Leave Fan off"</constant>
-<constant name="fanctl_opt2_tps">"On"</constant>
-<constant name="fanctl_opt2_vss">"On"</constant>
+<constant name="fanctl_opt2_tps">"Off"</constant>
+<constant name="fanctl_opt2_vss">"Off"</constant>
 <constant name="fanctl_settings_idleup">"Yes"</constant>
 <constant name="fanctl_settings_on">"On"</constant>
 <constant digits="0" name="canadc_id1">5.0</constant>
@@ -772,7 +772,7 @@
 <constant digits="0" name="canadc_off5">34.0</constant>
 <constant digits="0" name="canadc_off6">42.0</constant>
 <constant digits="0" name="ac_idleup_cl_targetadder" units="rpm">300.0</constant>
-<constant digits="0" name="fan_idleup_cl_targetadder" units="rpm">350.0</constant>
+<constant digits="0" name="fan_idleup_cl_targetadder" units="rpm">127.0</constant>
 <constant digits="1" name="boost_ctl_clt_threshold" units="°F">140.0</constant>
 <constant name="ac_idleup_set2_tps">"On"</constant>
 <constant name="ac_idleup_set2_vss">"On"</constant>
@@ -1243,9 +1243,9 @@
 <constant digits="0" name="s16_debug">0.0</constant>
 <constant digits="0" name="u08_debug134">0.0</constant>
 <constant name="AE_options">"Accel-pump AE"</constant>
-<constant digits="1" name="accel_blend_percent" units="%">100.0</constant>
-<constant digits="0" name="accel_tpsdot_threshold" units="%/sec">20.0</constant>
-<constant digits="0" name="accel_mapdot_threshold" units="kpa/sec">10.0</constant>
+<constant digits="1" name="accel_blend_percent" units="%">0.0</constant>
+<constant digits="0" name="accel_tpsdot_threshold" units="%/sec">2000.0</constant>
+<constant digits="0" name="accel_mapdot_threshold" units="kpa/sec">1000.0</constant>
 <constant digits="0" name="ae_lorpm2" units="rpm">6001.0</constant>
 <constant digits="0" name="ae_hirpm2" units="rpm">6001.0</constant>
 <constant digits="1" name="accel_blend_percent2" units="%">100.0</constant>
@@ -1283,9 +1283,9 @@
          7.3 
          1.4 
          -1.4 
-         -7.3 
-         -10.1 
-         -10.0 
+         -2.3 
+         -5.1 
+         -5.0 
       </constant>
 <constant name="ltt_opt_on">"Off"</constant>
 <constant name="ltt_opt_mode">"Timed"</constant>
@@ -1295,10 +1295,10 @@
 <constant name="ltt_led_out">"Off"</constant>
 <constant digits="1" name="ltt_thresh" units="%">100.0</constant>
 <constant digits="1" name="tc_minmap" units="kPa">0.0</constant>
-<constant name="can_bcast1_on">"On"</constant>
-<constant name="can_bcast1_280x4">"On"</constant>
-<constant name="can_bcast1_280x1">"On"</constant>
-<constant name="can_bcast1_289">"On"</constant>
+<constant name="can_bcast1_on">"Off"</constant>
+<constant name="can_bcast1_280x4">"Off"</constant>
+<constant name="can_bcast1_280x1">"Off"</constant>
+<constant name="can_bcast1_289">"Off"</constant>
 <constant name="can_bcast1_316">"Off"</constant>
 <constant name="can_bcast1_329">"Off"</constant>
 <constant name="can_bcast1_561">"Off"</constant>
@@ -1306,13 +1306,13 @@
 <constant name="can_bcast2_041">"Off"</constant>
 <constant name="can_bcast2_he351">"Off"</constant>
 <constant name="can_bcast2_23d">"Off"</constant>
-<constant name="can_bcast2_xxx">"Off"</constant>
-<constant digits="1" name="can_bcast_int" units="ms">249.984</constant>
+<constant name="can_bcast2_xxx">"On"</constant>
+<constant digits="1" name="can_bcast_int" units="ms">99.968</constant>
 <constant name="timedout1_in">"Off"</constant>
 <constant name="timedout1_out">"High Current Out 2"</constant>
 <constant digits="3" name="timedout1_offdelay" units="s">0.5</constant>
 <constant name="tstop_out">"Off"</constant>
-<constant name="can_enable_on">"On"</constant>
+<constant name="can_enable_on">"Off"</constant>
 <constant name="can_enable_alcan">"Off"</constant>
 <constant name="can_enable_baud">"500k"</constant>
 <constant digits="3" name="tstop_delay" units="s">1.0</constant>
@@ -1558,9 +1558,9 @@
 <constant name="can_outpc_gp62">"Off"</constant>
 <constant name="can_outpc_gp63">"Off"</constant>
 <constant name="can_rcv_opt_on">"Off"</constant>
-<constant digits="0" name="engine_state_accel_slow_thresh" units="rpm/sec">800.0</constant>
-<constant digits="0" name="engine_state_decel_slow_thresh" units="rpm/sec">-800.0</constant>
-<constant digits="1" name="engine_state_tps_closed_thresh" units="%">1.0</constant>
+<constant digits="0" name="engine_state_accel_slow_thresh" units="rpm/sec">200.0</constant>
+<constant digits="0" name="engine_state_decel_slow_thresh" units="rpm/sec">-200.0</constant>
+<constant digits="1" name="engine_state_tps_closed_thresh" units="%">2.0</constant>
 <constant digits="1" name="engine_state_overrun_map_thresh" units="kPa">25.0</constant>
 <constant digits="0" name="engine_state_overrun_rpm_thresh" units="rpm">1200.0</constant>
 <constant name="engine_state_flags_use_vss">"Off"</constant>
@@ -1579,7 +1579,7 @@
 <constant digits="0" name="log_trig_rpm" units="RPM">1200.0</constant>
 <constant digits="0" name="log_trig_tps" units="%">5.0</constant>
 <constant digits="0" name="baudhigh">115200.0</constant>
-<constant digits="0" name="fuelCorr_default" units="%">163.0</constant>
+<constant digits="0" name="fuelCorr_default" units="%">150.0</constant>
 <constant name="sdpulse_out">"Off"</constant>
 <constant digits="1" name="fuelSpkDel_default" units="deg">0.0</constant>
 <constant digits="1" name="map_phase_thresh" units="kPa">70.0</constant>
@@ -1845,7 +1845,7 @@
 <constant cols="1" digits="1" name="idle_voltage_comp_delta" rows="6" units="%">
          3.136 
          1.96 
-         0.784 
+         0.392 
          -0.784 
          -1.96 
          -3.136 
@@ -2075,13 +2075,13 @@
       </constant>
 <constant cols="8" digits="0" name="boost_ctl_pwm_targets" rows="8" units="%">
          0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 
-         15.0 15.0 15.0 15.0 15.0 15.0 15.0 15.0 
-         30.0 30.0 30.0 30.0 30.0 30.0 30.0 30.0 
-         30.0 30.0 30.0 30.0 30.0 30.0 30.0 30.0 
-         30.0 30.0 30.0 30.0 30.0 30.0 30.0 30.0 
-         30.0 30.0 30.0 30.0 30.0 30.0 30.0 30.0 
-         30.0 30.0 30.0 30.0 30.0 30.0 30.0 30.0 
-         30.0 30.0 30.0 30.0 30.0 30.0 30.0 30.0 
+         0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 
+         9.0 9.0 9.0 9.0 9.0 9.0 9.0 9.0 
+         18.0 18.0 18.0 18.0 18.0 18.0 18.0 18.0 
+         22.0 22.0 22.0 22.0 22.0 22.0 22.0 22.0 
+         26.0 26.0 26.0 26.0 26.0 26.0 26.0 26.0 
+         31.0 31.0 31.0 31.0 31.0 31.0 31.0 31.0 
+         35.0 35.0 35.0 35.0 35.0 35.0 35.0 35.0 
       </constant>
 <constant cols="1" digits="1" name="boost_ctl_pwmtarg_tps_bins" rows="8" units="%">
          0.0 
@@ -2104,40 +2104,40 @@
          6500.0 
       </constant>
 <constant cols="1" digits="1" name="primePWTable" rows="10" units="ms">
-         4.0 
-         3.6 
-         3.6 
-         3.2 
-         2.8 
-         2.8 
-         2.4 
-         2.0 
-         2.0 
-         2.0 
+         18.0 
+         16.8 
+         15.6 
+         14.4 
+         12.6 
+         11.4 
+         10.2 
+         9.0 
+         7.2 
+         6.0 
       </constant>
 <constant cols="1" digits="0" name="crankPctTable" rows="10" units="%">
-         280.0 
-         260.0 
-         240.0 
-         220.0 
-         200.0 
-         181.0 
-         161.0 
-         141.0 
-         200.0 
-         200.0 
+         183.0 
+         183.0 
+         183.0 
+         183.0 
+         183.0 
+         170.0 
+         158.0 
+         145.0 
+         133.0 
+         120.0 
       </constant>
 <constant cols="1" digits="0" name="asePctTable" rows="10" units="%">
-         47.0 
-         45.0 
-         43.0 
-         41.0 
-         39.0 
-         37.0 
-         35.0 
-         33.0 
-         31.0 
-         29.0 
+         24.0 
+         23.0 
+         22.0 
+         21.0 
+         20.0 
+         19.0 
+         18.0 
+         17.0 
+         16.0 
+         15.0 
       </constant>
 <constant cols="1" digits="0" name="aseCntTable" rows="10" units="cycles">
          350.0 
@@ -2196,115 +2196,115 @@
          6000.0 
       </constant>
 <constant cols="1" digits="0" name="EAEAWCKPAbins" rows="12" units="kPa">
-         30.0 
-         35.0 
-         40.0 
-         45.0 
-         50.0 
-         55.0 
-         60.0 
-         65.0 
-         70.0 
+         0.0 
+         7.3 
+         14.5 
+         21.8 
+         29.1 
+         36.4 
+         43.6 
+         50.9 
+         58.2 
+         65.5 
+         72.7 
          80.0 
-         90.0 
-         100.0 
       </constant>
 <constant cols="1" digits="0" name="EAESOCKPAbins" rows="12" units="kPa">
-         30.0 
-         35.0 
-         40.0 
-         45.0 
-         50.0 
-         55.0 
-         60.0 
-         65.0 
-         70.0 
-         80.0 
-         90.0 
+         0.0 
+         9.1 
+         18.2 
+         27.3 
+         36.4 
+         45.5 
+         54.5 
+         63.6 
+         72.7 
+         81.8 
+         90.9 
          100.0 
       </constant>
 <constant cols="1" digits="0" name="EAEBAWC" rows="12" units="%">
-         41.0 
-         43.0 
-         45.0 
-         46.0 
-         48.0 
          50.0 
-         52.0 
-         53.0 
-         55.0 
-         57.0 
-         59.0 
-         60.0 
+         50.0 
+         58.0 
+         67.0 
+         76.0 
+         80.0 
+         85.0 
+         88.0 
+         90.0 
+         91.0 
+         93.0 
+         94.0 
       </constant>
 <constant cols="1" digits="1" name="EAEBSOC" rows="12" units="%">
-         3.0 
-         3.3 
-         3.5 
-         3.8 
-         4.1 
-         4.4 
-         4.6 
-         4.9 
-         5.2 
-         5.5 
-         5.7 
-         6.0 
+         15.7 
+         16.4 
+         17.2 
+         17.9 
+         18.6 
+         19.1 
+         19.7 
+         20.2 
+         20.6 
+         21.0 
+         21.4 
+         21.7 
       </constant>
 <constant cols="1" digits="0" name="EAEAWN" rows="12" units="%">
+         85.0 
+         85.0 
+         85.0 
+         84.0 
+         83.0 
+         82.0 
+         81.0 
+         79.0 
+         78.0 
+         77.0 
+         76.0 
          75.0 
-         74.0 
-         73.0 
-         73.0 
-         72.0 
-         71.0 
-         70.0 
-         65.0 
-         60.0 
-         55.0 
-         50.0 
-         45.0 
       </constant>
 <constant cols="1" digits="0" name="EAESON" rows="12" units="%">
-         45.0 
-         49.0 
-         53.0 
-         57.0 
-         61.0 
-         65.0 
-         69.0 
-         75.0 
-         81.0 
-         88.0 
+         90.0 
+         91.0 
+         92.0 
+         93.0 
          94.0 
+         95.0 
+         95.0 
+         96.0 
+         97.0 
+         98.0 
+         99.0 
          100.0 
       </constant>
 <constant cols="1" digits="0" name="EAEAWW" rows="12" units="%">
-         65.0 
-         65.0 
-         65.0 
-         65.0 
-         65.0 
-         65.0 
-         65.0 
-         65.0 
-         65.0 
-         65.0 
-         65.0 
-         65.0 
+         107.0 
+         107.0 
+         107.0 
+         107.0 
+         107.0 
+         107.0 
+         106.0 
+         105.0 
+         103.0 
+         101.0 
+         100.0 
+         95.0 
       </constant>
 <constant cols="1" digits="0" name="EAESOW" rows="12" units="%">
-         100.0 
-         100.0 
-         100.0 
-         100.0 
-         100.0 
-         100.0 
-         100.0 
-         100.0 
-         100.0 
-         100.0 
-         100.0 
+         76.0 
+         76.0 
+         76.0 
+         76.0 
+         76.0 
+         76.0 
+         80.0 
+         84.0 
+         87.0 
+         91.0 
+         95.0 
          100.0 
       </constant>
 <constant cols="1" digits="1" name="baroCorrVals" rows="9" units="kPa">
@@ -2353,7 +2353,7 @@
          140.0 
          160.0 
          170.0 
-         180.0 
+         250.0 
       </constant>
 <constant cols="1" digits="1" name="EAESOWCLTbins" rows="12" units="deg">
          0.0 
@@ -2367,15 +2367,15 @@
          140.0 
          160.0 
          170.0 
-         180.0 
+         250.0 
       </constant>
 <constant cols="1" digits="0" name="pwmidle_target_rpms" rows="8" units="rpms">
-         1300.0 
-         1300.0 
-         1300.0 
-         1200.0 
-         1100.0 
-         1100.0 
+         1400.0 
+         1400.0 
+         1400.0 
+         1000.0 
+         1000.0 
+         1000.0 
          1000.0 
          950.0 
       </constant>
@@ -2387,7 +2387,7 @@
          110.0 
          120.0 
          130.0 
-         140.0 
+         200.0 
       </constant>
 <constant cols="1" digits="1" name="RevLimLookup" rows="8" units="°F">
          32.0 
@@ -2464,16 +2464,16 @@
          50.0 
       </constant>
 <constant cols="1" digits="1" name="pwmidle_crank_dutyorsteps_duty" rows="4" units="%">
-         70.168 
-         59.976 
-         47.432 
-         45.08 
+         65.464 
+         50.568 
+         45.472 
+         45.472 
       </constant>
 <constant cols="1" digits="0" name="pwmidle_crank_dutyorsteps_steps" rows="4" units="steps">
-         179.0 
-         153.0 
-         121.0 
-         115.0 
+         167.0 
+         129.0 
+         116.0 
+         116.0 
       </constant>
 <constant cols="1" digits="1" name="pwmidle_crank_clt_temps" rows="4" units="°F">
          30.0 
@@ -2483,19 +2483,19 @@
       </constant>
 <constant cols="1" digits="1" name="matclt_pct" rows="6" units="%">
          100.0 
-         60.0 
-         12.2 
-         0.0 
-         0.0 
+         50.0 
+         25.0 
+         12.0 
+         6.0 
          0.0 
       </constant>
 <constant cols="1" digits="0" name="matclt_flow" rows="6" units="load*rpm">
          0.0 
-         47200.0 
-         200700.0 
-         410000.0 
-         530000.0 
-         650000.0 
+         12000.0 
+         24000.0 
+         36000.0 
+         48000.0 
+         200000.0 
       </constant>
 <constant digits="0" name="user_value1">0.0</constant>
 <constant digits="0" name="user_value2">0.0</constant>
@@ -2515,13 +2515,13 @@
 <constant cols="1" digits="1" name="matCorrDelta2" rows="9" units="%">
          125.7 
          115.8 
-         106.6 
-         100.0 
-         100.0 
-         100.0 
-         100.0 
-         101.0 
-         102.0 
+         107.3 
+         101.7 
+         96.7 
+         92.1 
+         88.0 
+         80.7 
+         74.6 
       </constant>
 <constant cols="1" digits="0" name="UNALLOCATED_SPACE_2_0" rows="20" units="RAW">
          0.0 
@@ -2874,13 +2874,13 @@
       </constant>
 <constant cols="8" digits="0" name="boost_ctl_pwm_targets2" rows="8" units="%">
          0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 
-         15.0 15.0 15.0 15.0 15.0 15.0 15.0 15.0 
-         30.0 30.0 30.0 30.0 30.0 30.0 30.0 30.0 
-         30.0 30.0 30.0 30.0 50.0 50.0 50.0 50.0 
-         30.0 30.0 30.0 30.0 50.0 50.0 50.0 50.0 
-         30.0 30.0 30.0 30.0 50.0 50.0 50.0 50.0 
-         30.0 30.0 30.0 30.0 50.0 50.0 50.0 50.0 
-         30.0 30.0 30.0 30.0 50.0 50.0 50.0 50.0 
+         0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 
+         14.0 14.0 14.0 14.0 14.0 14.0 14.0 14.0 
+         29.0 29.0 29.0 29.0 29.0 29.0 29.0 29.0 
+         36.0 36.0 36.0 36.0 36.0 36.0 36.0 36.0 
+         43.0 43.0 43.0 43.0 43.0 43.0 43.0 43.0 
+         45.0 45.0 45.0 45.0 45.0 45.0 45.0 45.0 
+         45.0 45.0 45.0 45.0 45.0 45.0 45.0 45.0 
       </constant>
 <constant cols="1" digits="1" name="boost_ctl_pwmtarg_tps_bins2" rows="8" units="%">
          0.0 
@@ -2991,15 +2991,15 @@
          11.5 11.5 11.5 11.5 11.5 11.5 11.5 11.5 11.5 11.5 11.5 11.5 
       </constant>
 <constant cols="1" digits="0" name="wueBins" rows="10" units="%">
-         119.0 
+         143.0 
+         134.0 
+         126.0 
          118.0 
-         118.0 
-         117.0 
-         115.0 
-         114.0 
-         106.0 
-         103.0 
-         100.0 
+         113.0 
+         110.0 
+         110.0 
+         108.0 
+         104.0 
          100.0 
       </constant>
 <constant cols="1" digits="0" name="iacstepTable" rows="10" units="steps">
@@ -3071,16 +3071,16 @@
          400.0 
       </constant>
 <constant cols="1" digits="1" name="tempTable" rows="10" units="°F">
-         -40.0 
-         -20.0 
-         0.0 
-         20.0 
          40.0 
          60.0 
          80.0 
-         101.2 
-         127.9 
+         100.0 
+         120.0 
+         140.0 
+         160.0 
          170.0 
+         180.0 
+         250.0 
       </constant>
 <constant cols="1" digits="1" name="dwellvolts" rows="6" units="V">
          8.0 
@@ -3099,14 +3099,14 @@
          70.0 
       </constant>
 <constant cols="1" digits="1" name="cold_adv_table" rows="10" units="deg">
-         6.0 
-         5.0 
-         4.0 
-         3.0 
-         2.0 
-         1.0 
          0.0 
          0.0 
+         0.0 
+         0.0 
+         -7.0 
+         -10.0 
+         -8.9 
+         -7.0 
          0.0 
          0.0 
       </constant>
@@ -3541,26 +3541,26 @@
       </constant>
 <constant cols="1" digits="1" name="cranktaper_time" rows="6" units="s">
          0.0 
-         2.0 
-         4.0 
-         6.0 
-         8.0 
-         12.0 
+         0.3 
+         0.6 
+         0.9 
+         1.2 
+         1.5 
       </constant>
 <constant cols="1" digits="0" name="cranktaper_timeevents" rows="6" units="events">
          0.0 
-         20.0 
-         40.0 
-         60.0 
-         80.0 
-         120.0 
+         3.0 
+         6.0 
+         9.0 
+         12.0 
+         15.0 
       </constant>
 <constant cols="1" digits="0" name="cranktaper_pct" rows="6" units="%">
-         100.0 
-         100.0 
-         100.0 
-         100.0 
-         100.0 
+         120.0 
+         116.0 
+         112.0 
+         108.0 
+         104.0 
          100.0 
       </constant>
 <constant cols="1" digits="0" name="UNALLOCATED_SPACE_5_0" rows="68" units="RAW">
@@ -3706,47 +3706,47 @@
 </page>
 <page number="6" size="1024">
 <constant cols="16" digits="1" name="veTable1" rows="16" units="%">
-         62.6 62.6 62.8 63.0 64.7 69.7 70.1 63.0 63.6 63.2 64.7 66.3 66.6 67.4 67.6 67.4 
-         65.1 65.2 66.3 67.2 70.5 74.0 75.6 69.3 67.2 68.6 71.3 72.9 73.3 72.7 72.4 71.9 
-         69.0 69.3 72.4 74.1 76.2 77.8 79.3 77.6 76.5 77.8 80.0 80.7 80.9 80.0 79.3 78.3 
-         70.9 72.1 74.9 77.3 78.3 79.9 81.9 80.0 79.8 82.0 84.8 85.5 86.2 85.2 84.7 83.4 
-         71.6 72.5 76.0 77.7 79.0 81.0 84.2 81.5 82.9 85.4 88.7 89.3 89.6 88.9 88.4 87.2 
-         74.1 75.7 78.2 79.3 80.6 82.9 87.2 86.2 86.7 88.8 92.4 93.0 92.4 91.7 91.2 89.7 
-         75.8 77.4 79.7 81.0 82.6 84.0 88.5 88.5 89.1 91.3 94.6 95.3 94.8 94.0 93.2 91.9 
-         76.0 77.4 79.8 81.5 83.0 84.3 89.0 88.9 90.7 93.1 96.9 97.0 96.8 96.2 95.3 94.1 
-         78.2 79.6 82.1 83.0 83.6 85.8 89.7 89.5 91.7 95.1 98.2 98.1 97.8 97.7 97.3 96.4 
-         80.4 81.8 84.4 85.3 85.9 86.4 90.3 90.1 92.6 97.2 99.3 99.5 98.6 98.9 97.9 97.1 
-         80.4 81.8 84.4 85.3 85.9 86.4 90.0 90.1 94.0 97.7 100.0 100.9 99.9 100.0 99.4 98.1 
-         80.4 81.8 84.4 85.3 85.9 86.4 89.9 90.7 94.7 98.1 100.6 101.8 100.6 100.2 99.6 98.3 
-         80.4 81.8 84.4 85.3 85.9 86.4 90.1 91.1 94.7 98.9 101.8 102.3 101.4 101.2 100.2 98.4 
-         80.4 81.8 84.4 85.3 85.9 86.4 90.6 91.6 94.9 100.0 102.8 102.7 102.0 101.7 100.6 98.9 
-         80.4 81.8 84.4 85.3 85.9 86.4 90.2 92.0 95.9 100.6 103.0 102.7 102.6 102.2 101.4 99.5 
-         80.4 81.8 84.4 85.3 85.9 86.4 90.3 92.5 96.8 100.9 103.1 102.9 103.1 102.5 102.0 100.4 
+         67.0 67.8 70.1 69.9 71.8 73.6 75.8 65.2 64.8 68.1 71.4 77.2 78.3 78.6 78.3 78.3 
+         68.8 70.9 71.7 70.9 72.2 75.9 78.8 68.4 67.7 70.9 74.7 80.1 81.1 81.2 81.6 81.3 
+         71.2 73.9 74.4 74.9 76.2 78.8 81.4 75.9 76.0 78.1 79.8 81.0 82.3 82.5 83.0 82.1 
+         76.3 78.3 80.0 80.3 79.9 80.7 84.3 80.1 79.6 81.5 82.5 83.7 84.7 84.5 84.2 83.2 
+         76.9 79.2 81.1 81.8 80.8 80.8 83.8 81.9 80.2 81.9 84.1 88.5 89.0 88.3 88.2 86.9 
+         79.4 80.7 82.5 83.1 83.2 83.3 85.5 84.6 83.8 86.0 90.4 93.8 93.6 92.8 92.2 90.9 
+         80.0 81.2 83.0 83.6 83.6 84.2 86.2 85.0 85.0 87.1 92.3 95.7 95.0 94.0 93.2 91.9 
+         80.5 81.4 83.1 84.1 84.6 84.8 87.2 85.9 87.4 90.2 95.8 98.3 98.1 96.2 95.4 94.3 
+         80.4 81.0 83.6 84.7 85.1 85.9 87.3 87.5 88.9 92.3 97.2 100.4 100.1 98.7 97.7 96.5 
+         80.4 81.8 83.8 85.3 85.9 86.4 87.9 86.9 90.8 93.8 98.5 101.6 101.4 100.3 99.7 98.2 
+         80.4 81.8 84.4 85.3 85.9 86.4 88.0 87.2 91.5 94.9 99.6 102.6 102.1 100.9 100.4 99.2 
+         80.4 81.8 84.4 85.3 85.9 86.4 88.0 87.6 92.2 96.2 101.1 103.1 102.3 101.6 101.3 99.8 
+         80.4 81.8 84.4 85.3 85.9 86.4 87.8 88.6 94.0 98.0 101.8 103.4 102.8 102.5 101.8 100.3 
+         80.4 81.8 84.4 85.3 85.9 86.4 90.6 91.6 95.6 99.8 102.4 103.8 103.4 103.2 102.4 100.7 
+         80.4 81.8 84.4 85.3 85.9 86.4 90.2 92.0 96.3 100.6 103.1 104.1 104.1 103.6 103.2 101.3 
+         80.4 81.8 84.4 85.3 85.9 86.4 90.3 92.5 96.8 100.9 103.3 104.5 104.8 104.4 103.8 101.7 
       </constant>
 <constant cols="16" digits="1" name="veTable2" rows="16" units="%">
-         62.6 62.6 62.8 63.0 64.7 66.8 65.8 63.0 63.6 63.2 64.7 66.3 66.6 67.4 67.6 70.0 
-         65.1 65.2 66.3 67.2 70.5 74.0 73.6 69.2 67.2 68.6 70.2 71.0 72.2 72.7 72.4 72.6 
-         69.0 69.3 72.4 74.1 76.2 77.5 77.8 74.9 74.2 72.5 73.2 73.5 74.4 74.6 74.5 74.3 
-         70.9 72.1 74.9 77.3 78.3 79.5 77.8 75.4 76.6 75.6 75.1 76.6 76.6 77.3 77.6 77.1 
-         71.6 72.5 76.0 77.7 79.0 80.8 80.1 79.7 81.6 82.1 84.0 86.1 86.0 86.7 86.2 85.7 
-         74.1 75.7 78.2 79.3 80.6 83.3 84.1 84.3 86.8 90.3 94.2 95.4 94.9 94.0 93.3 91.7 
-         75.8 77.4 79.7 81.0 82.6 84.5 87.2 87.6 90.4 94.2 98.0 99.3 99.1 98.0 97.1 95.8 
-         76.0 77.4 79.8 81.5 83.0 84.7 90.0 92.9 94.2 98.5 103.0 103.6 102.8 101.2 99.8 98.0 
-         78.2 79.6 82.1 83.0 83.6 85.8 90.5 96.0 98.7 103.5 105.9 106.4 105.2 104.1 103.0 101.4 
-         80.4 81.8 84.4 85.3 85.9 86.4 90.3 96.2 104.1 108.7 111.0 109.7 109.0 107.5 106.2 103.9 
-         80.4 81.8 84.4 85.3 85.9 86.4 90.0 96.4 108.0 114.9 116.0 114.8 113.1 112.1 111.4 109.8 
-         80.4 81.8 84.4 85.3 85.9 86.4 89.9 96.7 111.3 120.6 124.2 123.5 121.5 119.3 118.0 116.0 
-         80.4 81.8 84.4 85.3 85.9 86.4 91.5 100.0 113.9 123.6 129.9 129.7 127.2 125.0 122.9 120.2 
-         80.4 81.8 84.4 85.3 85.9 86.4 94.0 103.9 117.0 125.1 131.6 132.4 130.6 128.4 126.2 123.1 
-         80.4 81.8 84.4 85.3 85.9 86.4 95.3 104.3 118.7 126.5 132.1 133.8 132.1 130.5 128.9 127.0 
-         80.4 81.8 84.4 85.3 85.9 86.4 96.7 106.4 118.0 128.1 133.6 135.0 133.5 132.0 131.3 129.3 
+         62.9 62.9 61.5 61.6 62.8 66.9 69.1 67.7 70.0 75.1 80.7 83.4 83.0 78.5 77.5 76.4 
+         65.9 65.9 65.9 65.8 67.5 71.6 73.3 72.0 74.9 79.6 84.3 87.9 87.1 83.0 81.7 80.4 
+         67.3 67.3 67.3 68.5 71.3 74.9 76.2 73.1 75.2 81.3 87.4 91.9 91.6 87.6 86.4 84.7 
+         73.3 73.3 72.9 74.5 75.3 77.9 78.1 74.4 76.7 84.3 90.3 94.9 94.3 91.0 89.9 88.1 
+         74.8 74.8 74.8 75.7 76.7 79.2 80.9 79.9 82.5 87.2 92.2 97.4 96.9 93.8 92.8 91.1 
+         75.5 75.5 75.6 76.6 78.7 82.3 83.2 83.3 87.0 91.2 95.0 98.2 98.3 96.5 95.2 93.9 
+         78.6 78.6 79.7 81.0 82.6 85.5 86.7 87.9 91.4 95.8 98.1 99.3 99.1 98.0 97.1 95.8 
+         77.4 77.4 79.8 81.5 83.0 85.4 88.1 90.9 93.7 98.2 103.1 103.7 102.7 101.2 99.8 98.0 
+         79.6 79.6 82.1 83.0 83.6 86.3 89.6 93.1 96.6 102.2 106.8 108.1 107.2 104.0 103.0 101.4 
+         81.8 81.8 84.4 85.3 85.9 86.4 90.1 94.7 100.5 106.3 111.3 112.1 111.8 109.0 108.0 106.0 
+         81.8 81.8 84.4 85.3 85.9 86.4 90.3 97.0 103.7 109.7 114.0 115.8 114.9 112.1 111.4 109.8 
+         81.8 81.8 84.4 85.3 85.9 86.4 91.3 99.6 106.3 111.7 116.3 118.4 117.6 116.2 115.6 113.7 
+         81.8 81.8 84.4 85.3 85.9 86.4 92.2 101.4 108.7 113.8 117.8 119.8 119.7 118.5 118.3 117.4 
+         81.8 81.8 84.4 85.3 85.9 86.4 94.0 102.1 110.6 115.6 119.6 121.3 122.4 120.8 120.1 119.5 
+         81.8 81.8 84.4 85.3 85.9 86.4 95.3 103.0 112.2 117.2 120.1 122.7 123.0 122.5 121.8 121.0 
+         81.8 81.8 84.4 85.3 85.9 86.4 96.7 104.6 113.7 118.2 121.9 123.8 124.2 123.6 123.2 122.2 
       </constant>
 </page>
 <page number="7" size="1024">
 <constant cols="16" digits="1" name="advanceTable1" rows="16" units="deg">
-         10.0 10.0 10.0 20.0 28.3 31.2 33.8 35.7 35.7 35.7 35.7 35.7 35.7 35.7 35.7 36.0 
-         10.0 10.0 10.0 20.0 26.9 30.0 32.5 34.1 34.1 34.1 34.1 34.1 34.1 34.1 34.1 34.4 
-         10.0 10.0 10.0 20.0 26.6 29.7 32.1 33.6 33.7 33.7 33.7 33.7 33.7 33.8 33.8 34.1 
+         15.0 15.0 19.4 25.0 28.3 31.2 33.8 35.7 35.7 35.7 35.7 35.7 35.7 35.7 35.7 36.0 
+         15.0 15.0 19.4 25.0 26.9 30.0 32.5 34.1 34.1 34.1 34.1 34.1 34.1 34.1 34.1 34.4 
+         15.0 15.0 19.4 25.0 26.6 29.7 32.1 33.6 33.7 33.7 33.7 33.7 33.7 33.8 33.8 34.1 
          14.9 15.0 19.2 24.5 26.0 29.0 31.3 32.5 32.7 32.7 32.8 32.9 33.0 33.1 33.2 33.5 
          14.5 14.7 18.9 24.0 25.5 27.8 29.6 30.7 31.0 31.2 31.4 31.6 31.9 32.3 32.5 32.8 
          14.2 14.6 18.9 24.1 25.5 26.8 27.9 28.8 29.4 29.7 30.0 30.4 30.9 31.4 31.8 32.1 
@@ -3762,20 +3762,20 @@
          9.9 10.0 10.2 10.4 10.6 10.7 10.9 11.0 11.3 11.5 11.9 12.7 13.3 13.7 13.8 14.1 
       </constant>
 <constant cols="16" digits="1" name="advanceTable2" rows="16" units="deg">
-         10.0 10.0 10.0 20.0 28.3 31.2 33.8 35.7 35.7 35.7 35.7 35.7 35.7 35.7 35.7 36.0 
-         10.0 10.0 10.0 20.0 26.9 30.0 32.5 34.1 34.1 34.1 34.1 34.1 34.1 34.1 34.1 34.4 
-         10.0 10.0 10.0 20.0 26.6 29.7 32.1 33.6 33.7 33.7 33.7 33.7 33.7 33.8 33.8 34.1 
+         15.0 15.0 19.4 25.0 28.3 31.2 33.8 35.7 35.7 35.7 35.7 35.7 35.7 35.7 35.7 36.0 
+         15.0 15.0 19.4 25.0 26.9 30.0 32.5 34.1 34.1 34.1 34.1 34.1 34.1 34.1 34.1 34.4 
+         15.0 15.0 19.4 25.0 26.6 29.7 32.1 33.6 33.7 33.7 33.7 33.7 33.7 33.8 33.8 34.1 
          14.9 15.0 19.2 24.5 26.0 29.0 31.3 32.5 32.7 32.7 32.8 32.9 33.0 33.1 33.2 33.5 
          14.5 14.7 18.9 24.0 25.5 27.8 29.6 30.7 31.0 31.2 31.4 31.6 31.9 32.3 32.5 32.8 
          14.2 14.6 18.9 24.1 25.5 26.8 27.9 28.8 29.4 29.7 30.0 30.4 30.9 31.4 31.8 32.1 
          14.0 14.4 18.5 23.4 24.9 25.5 26.1 26.8 27.9 28.3 28.7 29.2 29.8 30.6 31.1 31.4 
          14.1 14.6 18.2 22.5 24.0 24.5 25.0 25.6 26.8 27.1 27.6 28.4 29.1 29.9 30.4 30.7 
-         14.1 14.7 18.0 21.9 23.3 23.7 24.2 24.7 26.0 26.3 26.9 27.8 28.6 29.5 30.0 30.3 
-         14.2 15.0 17.7 20.8 22.1 22.4 22.7 23.2 24.5 24.8 25.5 26.7 27.7 28.6 29.1 29.4 
-         13.9 14.9 17.0 19.3 20.4 20.7 20.9 21.4 22.5 22.8 23.4 24.6 25.5 26.3 26.8 27.1 
-         13.6 14.7 16.3 17.8 18.8 19.0 19.2 19.6 20.6 20.9 21.5 22.5 23.4 24.1 24.5 24.8 
-         14.4 15.3 16.4 17.7 18.4 18.6 18.8 19.2 19.9 20.3 20.8 21.8 22.6 23.2 23.6 23.9 
-         14.2 14.8 15.6 16.5 17.1 17.3 17.5 17.8 18.3 18.6 19.1 20.0 20.8 21.3 21.6 21.9 
+         14.1 14.5 17.9 21.9 23.3 23.8 24.2 24.8 25.9 26.2 26.7 27.5 28.2 29.0 29.5 29.8 
+         14.0 14.5 17.3 20.7 22.0 22.4 22.8 23.3 24.4 24.6 25.1 25.9 26.6 27.3 27.8 28.1 
+         13.9 14.4 16.8 19.6 20.7 21.1 21.4 21.9 22.8 23.0 23.5 24.3 25.0 25.7 26.1 26.4 
+         13.8 14.3 16.2 18.5 19.4 19.7 20.0 20.4 21.2 21.5 22.0 22.8 23.5 24.0 24.4 24.7 
+         13.8 14.2 15.6 17.3 18.0 18.3 18.5 18.9 19.5 19.8 20.3 21.1 21.8 22.3 22.6 22.9 
+         13.7 14.1 15.1 16.1 16.7 16.9 17.1 17.5 18.0 18.2 18.7 19.5 20.2 20.6 20.9 21.2 
          13.6 14.0 14.5 15.0 15.4 15.6 15.7 16.0 16.4 16.6 17.1 17.9 18.6 19.0 19.2 19.5 
          12.9 13.0 13.2 13.4 13.6 13.7 13.9 14.0 14.3 14.5 14.9 15.7 16.3 16.7 16.8 17.1 
       </constant>
@@ -3874,7 +3874,7 @@
          7000.0 
       </constant>
 <constant cols="1" digits="1" name="fmap_table1" rows="16" units="kPa">
-         20.0 
+         15.0 
          30.0 
          40.0 
          60.0 
@@ -3907,7 +3907,7 @@
          195.0 
          210.0 
          225.0 
-         240.0 
+         250.0 
       </constant>
 <constant cols="1" digits="1" name="fmap_table3" rows="16" units="kPa">
          20.0 
@@ -4015,7 +4015,7 @@
          185.0 
          203.0 
          221.0 
-         240.0 
+         260.0 
       </constant>
 <constant cols="1" digits="1" name="smap_table3" rows="16" units="kPa">
          20.0 
@@ -4404,18 +4404,18 @@
          190.0 
       </constant>
 <constant cols="5" digits="1" name="pwmidle_cl_initialvalues_duties" rows="5" units="%">
-         23.912 23.912 23.912 23.912 23.912 
-         23.912 23.912 23.912 23.912 23.912 
-         23.912 23.912 23.912 23.912 23.912 
-         23.912 23.912 23.912 23.912 23.912 
-         23.912 23.912 23.912 23.912 23.912 
+         19.992 30.184 37.632 46.256 54.88 
+         19.992 30.184 37.632 46.256 54.88 
+         19.992 30.184 22.736 23.128 23.912 
+         14.896 24.696 17.248 17.64 18.032 
+         14.896 30.184 17.248 17.64 18.032 
       </constant>
 <constant cols="5" digits="0" name="pwmidle_cl_initialvalues_steps" rows="5" units="steps">
-         61.0 61.0 61.0 61.0 61.0 
-         61.0 61.0 61.0 61.0 61.0 
-         61.0 61.0 61.0 61.0 61.0 
-         61.0 61.0 61.0 61.0 61.0 
-         61.0 61.0 61.0 61.0 61.0 
+         51.0 77.0 96.0 118.0 140.0 
+         51.0 77.0 96.0 118.0 140.0 
+         51.0 77.0 58.0 59.0 61.0 
+         38.0 63.0 44.0 45.0 46.0 
+         38.0 77.0 44.0 45.0 46.0 
       </constant>
 <constant cols="1" digits="1" name="knock_clts" rows="4" units="°F">
          40.0 
@@ -4797,16 +4797,16 @@
          2.0 
       </constant>
 <constant cols="1" digits="0" name="crankPctTable2" rows="10" units="%">
-         420.0 
-         365.0 
-         310.0 
-         255.0 
-         200.0 
-         181.0 
-         161.0 
-         141.0 
-         140.0 
-         140.0 
+         400.0 
+         363.0 
+         325.0 
+         288.0 
+         250.0 
+         224.0 
+         198.0 
+         172.0 
+         146.0 
+         120.0 
       </constant>
 <constant cols="1" digits="0" name="asePctTable2" rows="10" units="%">
          45.0 
@@ -5890,23 +5890,23 @@
 <constant cols="1" digits="0" name="blendx1" rows="9" units="X">
          0.0 
          12.0 
-         20.0 
-         36.0 
-         47.0 
-         59.0 
-         71.0 
-         81.0 
-         90.0 
+         25.0 
+         38.0 
+         50.0 
+         63.0 
+         75.0 
+         88.0 
+         100.0 
       </constant>
 <constant cols="1" digits="0" name="blendx2" rows="9" units="X">
-         0.0 
-         12.0 
-         26.0 
-         39.0 
+         10.0 
+         20.0 
+         30.0 
+         40.0 
          50.0 
-         58.0 
+         60.0 
          70.0 
-         88.0 
+         85.0 
          100.0 
       </constant>
 <constant cols="1" digits="0" name="blendx3" rows="9" units="X">
@@ -5943,10 +5943,10 @@
          100.0 
       </constant>
 <constant cols="1" digits="0" name="blendx6" rows="9" units="X">
-         0.0 
-         12.0 
-         25.0 
-         38.0 
+         10.0 
+         20.0 
+         30.0 
+         40.0 
          50.0 
          60.0 
          70.0 
@@ -5966,33 +5966,33 @@
       </constant>
 <constant cols="1" digits="1" name="blendx8" rows="9" units="Flex%">
          10.0 
-         19.4 
-         28.8 
-         38.2 
-         47.5 
-         56.9 
-         69.5 
-         84.1 
+         21.3 
+         32.5 
+         43.8 
+         55.0 
+         66.3 
+         77.5 
+         88.8 
          100.0 
       </constant>
 <constant cols="1" digits="0" name="blendy1" rows="9" units="VE2">
          0.0 
          0.0 
+         14.0 
+         29.0 
+         43.0 
+         57.0 
+         71.0 
+         86.0 
+         100.0 
+      </constant>
+<constant cols="1" digits="0" name="blendy2" rows="9" units="Spk2">
          0.0 
          17.0 
          33.0 
          50.0 
          67.0 
          83.0 
-         100.0 
-      </constant>
-<constant cols="1" digits="0" name="blendy2" rows="9" units="Spk2">
-         0.0 
-         0.0 
-         0.0 
-         25.0 
-         50.0 
-         75.0 
          100.0 
          100.0 
          100.0 
@@ -6032,11 +6032,11 @@
       </constant>
 <constant cols="1" digits="0" name="blendy6" rows="9" units="Boost2">
          0.0 
-         0.0 
-         25.0 
+         17.0 
+         33.0 
          50.0 
-         75.0 
-         100.0 
+         67.0 
+         83.0 
          100.0 
          100.0 
          100.0 
@@ -6059,8 +6059,8 @@
          38.0 
          50.0 
          62.0 
-         79.0 
-         90.0 
+         75.0 
+         88.0 
          100.0 
       </constant>
 <constant cols="6" digits="1" name="fpd_duty" rows="6" units="%">
@@ -6199,30 +6199,30 @@
 </page>
 <page number="15" size="1024">
 <constant cols="1" digits="0" name="qfrtfielddata" rows="256">
-         0.0 
-         0.0 
-         0.0 
-         0.0 
-         0.0 
-         0.0 
-         0.0 
-         0.0 
-         0.0 
-         0.0 
-         0.0 
-         0.0 
-         0.0 
-         0.0 
-         0.0 
-         0.0 
-         0.0 
-         0.0 
-         0.0 
-         0.0 
-         0.0 
-         0.0 
-         0.0 
-         0.0 
+         16384.0 
+         16386.0 
+         16390.0 
+         16392.0 
+         8203.0 
+         8204.0 
+         16400.0 
+         16402.0 
+         16404.0 
+         16406.0 
+         16408.0 
+         16410.0 
+         16424.0 
+         16426.0 
+         16434.0 
+         16452.0 
+         8270.0 
+         8271.0 
+         8272.0 
+         16618.0 
+         8444.0 
+         16760.0 
+         16806.0 
+         8639.0 
          0.0 
          0.0 
          0.0 
@@ -6493,7 +6493,7 @@
          7000.0 
       </constant>
 <constant cols="1" digits="1" name="ltt_loads" rows="16" units="%">
-         20.0 
+         15.0 
          30.0 
          40.0 
          60.0 
@@ -6862,14 +6862,14 @@
       </constant>
 <constant cols="1" digits="0" name="UNALLOCATED_TOP_15" rows="28" units="RAW">
          149.0 
-         105.0 
-         16.0 
+         89.0 
+         64.0 
          94.0 
-         201.0 
+         73.0 
          178.0 
-         34.0 
-         51.0 
-         96.0 
+         66.0 
+         17.0 
+         64.0 
          238.0 
          72.0 
          161.0 
@@ -6877,16 +6877,16 @@
          223.0 
          194.0 
          55.0 
-         133.0 
-         160.0 
+         129.0 
+         162.0 
          88.0 
-         80.0 
+         64.0 
          126.0 
          8.0 
          118.0 
-         125.0 
+         253.0 
          170.0 
-         19.0 
+         17.0 
          217.0 
          81.0 
       </constant>
@@ -7319,24 +7319,24 @@
       </constant>
 <constant digits="2" name="etc_idlescale" units="%">5.0</constant>
 <constant cols="8" digits="1" name="dwell_table_values" rows="8" units="%">
-         2.5 2.5 2.5 2.5 2.5 2.5 2.5 2.5 
-         2.5 2.5 2.5 2.5 2.5 2.5 2.5 2.5 
-         2.5 2.5 2.5 2.5 2.5 2.5 2.5 2.5 
-         2.5 2.5 2.5 2.5 2.5 2.5 2.5 2.5 
-         2.5 2.5 2.5 2.5 2.5 2.5 2.5 2.5 
-         2.5 2.5 2.5 2.5 2.5 2.5 2.5 2.5 
-         2.5 2.5 2.5 2.5 2.5 2.5 2.5 2.5 
-         2.5 2.5 2.5 2.5 2.5 2.5 2.5 2.5 
+         2.5 2.4 2.3 2.2 2.1 2.1 2.0 1.9 
+         2.5 2.4 2.3 2.2 2.1 2.1 2.0 1.9 
+         2.5 2.4 2.3 2.2 2.1 2.1 2.0 1.9 
+         2.5 2.4 2.3 2.2 2.1 2.1 2.0 1.9 
+         2.5 2.4 2.3 2.2 2.1 2.1 2.0 1.9 
+         2.5 2.4 2.3 2.2 2.1 2.1 2.0 1.9 
+         2.5 2.4 2.3 2.2 2.1 2.1 2.0 1.9 
+         2.5 2.4 2.3 2.2 2.1 2.1 2.0 1.9 
       </constant>
 <constant cols="1" digits="0" name="dwell_table_rpms" rows="8" units="RPM">
          500.0 
-         1000.0 
-         1500.0 
+         1200.0 
          2000.0 
          3000.0 
          4000.0 
+         5000.0 
          6000.0 
-         8000.0 
+         7500.0 
       </constant>
 <constant cols="1" digits="1" name="dwell_table_loads" rows="8" units="kPa">
          20.0 
@@ -7461,14 +7461,14 @@
 <constant digits="0" name="can_rcv_add15">0.0</constant>
 <constant digits="0" name="can_rcv_add16">0.0</constant>
 <constant digits="0" name="can_bcast_user_id">1234.0</constant>
-<constant digits="0" name="can_bcast_user_d0">0.0</constant>
+<constant digits="0" name="can_bcast_user_d0">1.0</constant>
 <constant digits="0" name="can_bcast_user_d1">0.0</constant>
 <constant digits="0" name="can_bcast_user_d2">0.0</constant>
 <constant digits="0" name="can_bcast_user_d3">0.0</constant>
 <constant digits="0" name="can_bcast_user_d4">0.0</constant>
 <constant digits="0" name="can_bcast_user_d5">0.0</constant>
 <constant digits="0" name="can_bcast_user_d6">0.0</constant>
-<constant digits="0" name="can_bcast_user_d7">0.0</constant>
+<constant digits="0" name="can_bcast_user_d7">1.0</constant>
 <constant name="iobox_opta1">"Off"</constant>
 <constant name="iobox_opta1adv">"Automatic"</constant>
 <constant name="iobox_opta1canin">"CANIN1"</constant>
